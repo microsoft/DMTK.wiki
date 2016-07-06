@@ -1,5 +1,6 @@
 **DMTK**
 * [Overview](https://github.com/Microsoft/DMTK/wiki)
+* [News](https://github.com/Microsoft/DMTK/news)
 
 **Multiverso**
 * [Overview](https://github.com/Microsoft/multiverso/wiki/Overview)
