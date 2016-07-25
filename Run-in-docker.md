@@ -54,7 +54,7 @@ If we want to use files which are not in docker, we can use the option '-v' to m
 Docker is ran as a process. So we can use [mpi](https://www.open-mpi.org/doc/v1.8/man1/mpirun.1.php) to run the docker process which runs [LogisticRegression](https://github.com/Microsoft/multiverso/tree/master/Applications/LogisticRegression).
 We can use the option '-p' to map local port to port inside docker.
 
-`docker run -t -i -v /local/port:/port/inside/docker repo[:tag] <program> <args>`
+`docker run -t -i -p /local/port:/port/inside/docker repo[:tag] <program> <args>`
 
 
 
