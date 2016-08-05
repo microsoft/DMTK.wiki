@@ -1,15 +1,13 @@
-We provide two dockerfile in [docker](https://github.com/Microsoft/multiverso) for docker users.
-[LightLDADockerfile](https://github.com/Microsoft/multiverso) contains [lightlda](https://github.com/Microsoft/lightlda/tree/master) which is based 
-[multiverso-v1](https://github.com/Microsoft/multiverso/tree/multiverso-initial).
-[MultiversoV2Dockerfile](https://github.com/Microsoft/multiverso) contains [multiveros-v2](https://github.com/Microsoft/multiverso).
-In this document, we use [MultiversoV2Dockerfile](https://github.com/Microsoft/multiverso) and 
+We provide [Dockerfile](https://github.com/Microsoft/multiverso/tree/master/deploy/docker) for docker users.
+
+In this document, we use [Dockerfile](https://github.com/Microsoft/multiverso/blob/master/deploy/docker/Dockerfile) and 
 the application [LogisticRegression](https://github.com/Microsoft/multiverso/tree/master/Applications/LogisticRegression)
 as the example. You can find how to use [LogisticRegression](https://github.com/Microsoft/multiverso/tree/master/Applications/LogisticRegression) in [wiki](https://github.com/Microsoft/multiverso/wiki/Logistic-Regression).
 
 
 # Install docker
 
-install docker according to [docs of docker](https://docs.docker.com/).
+Install docker according to [docs of docker](https://docs.docker.com/).
 After you install docker, you can use the command 'docker' or 'docker --help'
 to look over the commands of docker.
 
@@ -25,7 +23,7 @@ repo is the name of docker image. You also can add tag name to it.
 <dockerfile> is the path of Dockerfile which you want to build.
 You can use this command to build docker image from local Dockerfile.
 
-Example: `docker build -t dmtk:v2 - MultiversoV2Dockerfile`
+Example: `docker build -t multiverso/deploy/docker:ubuntu - Dockerfile`
 
 ## Get docker image from public [hub](https://hub.docker.com/)
 
